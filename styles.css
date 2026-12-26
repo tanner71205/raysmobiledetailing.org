@@ -104,8 +104,11 @@ input {
 }
 
 .brand img {
-  height: 58px;
-  width: auto;
+  height: 52px;
+  width: 52px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
 }
 
 .brand-text {
@@ -700,8 +703,11 @@ input {
 }
 
 .footer-inner img {
-  height: 210px;
-  width: auto;
+  height: 112px;
+  width: 112px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
 }
 
 .socials {
